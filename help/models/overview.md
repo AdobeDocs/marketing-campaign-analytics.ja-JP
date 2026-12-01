@@ -36,9 +36,9 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: c75532d37a87f39cb61eabd58333b39895cf3a69
+source-git-commit: 1bd2c11ec0744af06004969d95344e421b7884bc
 workflow-type: tm+mt
-source-wordcount: '1329'
+source-wordcount: '1345'
 ht-degree: 0%
 ---
 # モデルの概要
@@ -82,6 +82,8 @@ Funnelでは、コンバージョンに焦点を当てたMMM モデルでは、�
 
 * Funnelの上位の目標に貢献したメディアとマーケティング戦術。
 * どのメディアとマーケティング戦術がコンバージョン目標に間接的な影響を与えたか。 Funnelモデルの上部の重みは、funnelモデルの下部への入力であり、関連するメディアやマーケティング戦術により高い重みを与えます。
+
+完全なfunnel モデリングを設定するのは、[&#x200B; モデルを構築](#build-models)するときに行います。
 
 ## モデルを構築
 
@@ -196,7 +198,7 @@ Funnelでは、コンバージョンに焦点を当てたMMM モデルでは、�
 
      1. ドロップダウンメニューから&#x200B;**[!UICONTROL Training frequency]**&#x200B;を選択します：**[!UICONTROL Monthly]**、**[!UICONTROL Quarterly]**、**[!UICONTROL Yearly]**、または&#x200B;**[!UICONTROL None]**。
 
-   * フル funnel モデルが有効になっている場合は、無効になっているフル funnel アトリビューションが表示されます。 この設定は変更できません。
+   * 完全なfunnel モデルが有効になっている場合、オプション **[!UICONTROL Enable full funnel attribution]**&#x200B;は無効になります。 モデルでオプションを有効にした後は、完全なfunnel モデリングをオフにすることはできません。
 
    * Customer Journey Analytics[&#128279;](build.md#customer-journey-analytics)でスコアデータを利用できるようにするには、**[!UICONTROL Enable scores for Customer Journey Analytics]**&#x200B;を選択します。
 
